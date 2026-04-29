@@ -1,0 +1,38 @@
+{
+  "name": "cde-tracker-skill",
+  "version": "1.0.0",
+  "description": "抓取国家药品监督管理局药品审评中心(CDE)受理品种目录数据，输出JSON和格式化Excel表格",
+  "main": "index.js",
+  "bin": {
+    "cde-tracker-skill": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cde",
+    "drug",
+    "registration",
+    "china",
+    "pharmaceutical",
+    "scraper",
+    "skill"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "scripts/",
+    "references/",
+    "SKILL.md",
+    "README.md",
+    ".env.example"
+  ]
+}
